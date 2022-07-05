@@ -22,7 +22,7 @@ Início: 21/06/2022
 Fim: 05/07/2022
 
 ### Atividades:
-#### Em grupo:
+#### Grupo:
 - Reunião com os Metas-Coaching (29/06/2022)
   Reunião de apresentação do grupo com os Metas-Coaching para alinhamento com a comunidade e agendamento de novo reunião de aspecto técnico (data provável: 06/07/2022). 
 - Ambientação com o projeto
