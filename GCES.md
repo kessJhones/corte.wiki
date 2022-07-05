@@ -12,7 +12,7 @@
 | 180105345  | Lucas Lima Ferraz               |
 | 180103431  | João Victor Valadão de Brito    |
 
-# Sprints:
+# Sprints
 - Início: Terça-Feira
 - Duração: 2 semanas
 - Planning: às quintas (horário da aula): 17h às 17h50
@@ -21,14 +21,14 @@
 - Início: 21/06/2022
 - Fim: 05/07/2022
 
-### Atividades:
-#### Grupo:
+### Atividades
+#### Grupo
 - Reunião com os Metas-Coaching (29/06/2022)
   - Reunião de apresentação do grupo com os Metas-Coaching para alinhamento com a comunidade e agendamento de novo reunião de aspecto técnico (data provável: 06/07/2022). 
 - Ambientação com o projeto
   - Membros do grupo reuniram esforços para para configurar e subir o ambiente da aplicação em suas máquinas, e compreender a arquitetura do projeto documentando as dificuldades encontradas. 
 
-#### Individuais:
+#### Individuais
 
 Kess Jhones:
 - Configuração do ambiente aplicação, no linux e windows 11(WSL2).
